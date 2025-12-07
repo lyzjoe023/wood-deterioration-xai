@@ -9,6 +9,9 @@ The web-based demo can be accessed here:
 
 https://wood-deterioration-xai.streamlit.app
 
+User study for Human baseline in figma:
+https://www.figma.com/board/c3X5fCzqMLJXjdL0G3QA0N/XAI-An-AI-Literacy-Oriented-Explainable-System-for-Heritage-Learning?node-id=4-60&t=R7jeAQttnHNDevNm-1
+
 No installation is required. Users can upload a JPG/PNG image of wood and immediately view classification results and model explanations.
 
 
