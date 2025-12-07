@@ -1,0 +1,8 @@
+streamlit
+numpy
+Pillow
+matplotlib
+opencv-python-headless
+shap
+tensorflow
+keras
