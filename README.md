@@ -5,12 +5,14 @@ This repository contains the interactive Explainable AI (XAI) demo developed for
 
 Live Demo
 
-The web-based demo can be accessed here:
-
+1.The web-based demo can be accessed here:
 https://wood-deterioration-xai.streamlit.app
 
-User study for Human baseline in figma:
+2.User study for Human baseline in figma:
 https://www.figma.com/board/c3X5fCzqMLJXjdL0G3QA0N/XAI-An-AI-Literacy-Oriented-Explainable-System-for-Heritage-Learning?node-id=4-60&t=R7jeAQttnHNDevNm-1
+
+3. Google Form
+https://docs.google.com/forms/d/1CiDZEFhV8Nckq5ugcrwjJdDgrVOUCnxygeVrZK2gmHM/edit
 
 No installation is required. Users can upload a JPG/PNG image of wood and immediately view classification results and model explanations.
 
